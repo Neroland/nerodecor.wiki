@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/seven-worlds/>
+
 # Seven Worlds
 
 Twenty-four building blocks, three or four for each of the seven Nerospace worlds. They are named after those

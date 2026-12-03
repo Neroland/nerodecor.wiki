@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/conduits/>
+
 # Conduits
 
 Pipes, ducts and cable runs. All of them are decorative: nothing flows through them.

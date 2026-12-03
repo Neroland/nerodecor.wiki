@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/chroma-guide/>
+
 # Chroma Guide
 
 Chroma is NeroDecor's lighting system. A **Chroma Hub** controls the colour of every block linked to it, can

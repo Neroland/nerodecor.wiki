@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/chroma-lights/>
+
 # Chroma Lights
 
 Twelve light fittings made to be coloured by a [Chroma Hub](Chroma-Guide.md). Every one is a dark navy

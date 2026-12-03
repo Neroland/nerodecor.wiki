@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/luminous-collection/>
+
 # Luminous Collection
 
 NeroDecor's signature set (added in **0.4.0**): fourteen blocks and three slabs built in the

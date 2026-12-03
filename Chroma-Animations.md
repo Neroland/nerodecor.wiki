@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/chroma-animations/>
+
 # Chroma Animations
 
 A Chroma Hub can do more than hold one colour per block. Since 0.8.0 "Chroma" each hub stores up to

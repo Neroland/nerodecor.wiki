@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/bulkhead/>
+
 # Bulkhead
 
 Doors, hatches, frames and glazing for airlocks and hulls. Doors are animated by a block entity: they slide,

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/greebles/>
+
 # Greebles
 
 Small surface details that make a base look lived in. All of them mount on a face of their own block space

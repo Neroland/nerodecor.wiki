@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/privacy/>
+
 # Privacy
 
 NeroDecor's blocks are decoration, but **Chroma hubs** (0.8.0) remember a little about players. This

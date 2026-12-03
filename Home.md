@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/>
+
 # NeroDecor Wiki
 
 Player- and contributor-facing documentation for **NeroDecor**, part of the Neroland ecosystem.

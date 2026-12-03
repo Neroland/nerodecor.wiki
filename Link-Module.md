@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/link-module/>
+
 # Companion Link Module
 
 NeroDecor publishes two things to NeroLink companion clients (the phone app that talks to your

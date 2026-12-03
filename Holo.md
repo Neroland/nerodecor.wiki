@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/holo/>
+
 # Holo
 
 Holograms, signs and display stands. The projector, sign, globe and table have block entities that draw

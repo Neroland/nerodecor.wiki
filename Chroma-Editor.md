@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/chroma-editor/>
+
 # Chroma Hub Editor
 
 Using a **Chroma Hub** with an empty hand opens the hub screen. You need at least the **Viewer** role

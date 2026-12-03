@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/chroma-cube-and-paint-gun/>
+
 # Chroma Cube, Paint Gun and the neon fold (0.8.0)
 
 ## Chroma Cube

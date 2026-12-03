@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerodecor/ancients/>
+
 # Ancients
 
 Weathered precursor architecture with dormant glyph technology. One invented alphabet runs through every
